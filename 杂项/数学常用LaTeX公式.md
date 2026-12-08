@@ -2,50 +2,50 @@
 
 ## 1. 基本运算符号
 
-|符号|LaTeX 代码|示例效果（描述）|
-|---|---|---|
-|加号|`+`|a+ba+b|
-|减号|`-`|a−ba−b|
-|乘号（点）|`\cdot`|a⋅ba⋅b|
-|乘号（叉）|`\times`|a×ba×b|
-|除号|`\div`|a÷ba÷b|
-|分数|`\frac{a}{b}`|abba​|
-|正负号|`\pm`|±a±a|
-|负正号|`\mp`|∓a∓a|
-|根号|`\sqrt{x}`|xx​|
-|n次根号|`\sqrt[n]{x}`|xnnx​|
+| 符号    | LaTeX 代码      | 示例效果（描述）      |
+| ----- | ------------- | ------------- |
+| 加号    | `+`           | a+ba+b        |
+| 减号    | `-`           | a−ba−b        |
+| 乘号（点） | `\cdot`       | a⋅ba⋅b        |
+| 乘号（叉） | `\times`      | a×ba×b        |
+| 除号    | `\div`        | a÷ba÷b        |
+| 分数    | `\frac{a}{b}` | $\frac{a}{b}$ |
+| 正负号   | `\pm`         | ±a±a          |
+| 负正号   | `\mp`         | ∓a∓a          |
+| 根号    | `\sqrt{x}`    | xx​           |
+| n次根号  | `\sqrt[n]{x}` | xnnx​         |
 
 ## 2. 关系运算符
 
-|符号|LaTeX 代码|示例效果|
-|---|---|---|
-|等于|`=`|a=ba=b|
-|不等于|`\ne` 或 `\neq`|a≠ba=b|
-|约等于|`\approx`|a≈ba≈b|
-|相似|`\sim`|a∼ba∼b|
-|全等|`\cong`|△ABC≅△DEF△ABC≅△DEF|
-|恒等于|`\equiv`|a≡ba≡b|
-|小于等于|`\le` 或 `\leq`|a≤ba≤b|
-|大于等于|`\ge` 或 `\geq`|a≥ba≥b|
-|远小于|`\ll`|a≪ba≪b|
-|远大于|`\gg`|a≫ba≫b|
+| 符号   | LaTeX 代码       | 示例效果               |
+| ---- | -------------- | ------------------ |
+| 等于   | `=`            | a=ba=b             |
+| 不等于  | `\ne` 或 `\neq` | a≠ba=b            |
+| 约等于  | `\approx`      | a≈ba≈b             |
+| 相似   | `\sim`         | a∼ba∼b             |
+| 全等   | `\cong`        | △ABC≅△DEF△ABC≅△DEF |
+| 恒等于  | `\equiv`       | a≡ba≡b             |
+| 小于等于 | `\le` 或 `\leq` | a≤ba≤b             |
+| 大于等于 | `\ge` 或 `\geq` | a≥ba≥b             |
+| 远小于  | `\ll`          | a≪ba≪b             |
+| 远大于  | `\gg`          | a≫ba≫b             |
 
 ## 3. 希腊字母（小写）
 
-|符号|LaTeX 代码|符号|LaTeX 代码|
-|---|---|---|---|
-|α|`\alpha`|β|`\beta`|
-|γ|`\gamma`|δ|`\delta`|
-|ε|`\epsilon`|ζ|`\zeta`|
-|η|`\eta`|θ|`\theta`|
-|ι|`\iota`|κ|`\kappa`|
-|λ|`\lambda`|μ|`\mu`|
-|ν|`\nu`|ξ|`\xi`|
-|ο|`\omicron`|π|`\pi`|
-|ρ|`\rho`|σ|`\sigma`|
-|τ|`\tau`|υ|`\upsilon`|
-|φ|`\phi`|χ|`\chi`|
-|ψ|`\psi`|ω|`\omega`|
+| 符号  | LaTeX 代码   | 符号  | LaTeX 代码   |
+| --- | ---------- | --- | ---------- |
+| α   | `\alpha`   | β   | `\beta`    |
+| γ   | `\gamma`   | δ   | `\delta`   |
+| ε   | `\epsilon` | ζ   | `\zeta`    |
+| η   | `\eta`     | θ   | `\theta`   |
+| ι   | `\iota`    | κ   | `\kappa`   |
+| λ   | `\lambda`  | μ   | `\mu`      |
+| ν   | `\nu`      | ξ   | `\xi`      |
+| ο   | `\omicron` | π   | `\pi`      |
+| ρ   | `\rho`     | σ   | `\sigma`   |
+| τ   | `\tau`     | υ   | `\upsilon` |
+| φ   | `\phi`     | χ   | `\chi`     |
+| ψ   | `\psi`     | ω   | `\omega`   |
 
 > 大写希腊字母：将首字母大写，如 `\Gamma` → Γ，`\Delta` → Δ，`\Omega` → Ω。
 
